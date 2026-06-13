@@ -1,0 +1,25 @@
+:root{
+  --bg: #F5F7FA;
+  --primary: #2F6F8F;
+  --secondary: #5DA57E;
+  --accent: #F2B880;
+  --text: #1F2933;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);margin:0}
+.app{display:flex;flex-direction:column;min-height:100vh}
+.top{background:linear-gradient(90deg,var(--primary),var(--secondary));color:white;padding:1rem}
+.main{flex:1;display:flex;gap:1rem;padding:1rem}
+.sidebar{width:220px;background:white;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.content{flex:1;background:white;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.topics{display:flex;flex-direction:column;gap:0.5rem}
+.topic-btn{border:0;padding:0.6rem;border-radius:6px;background:var(--bg);cursor:pointer;text-align:left}
+.topic-btn:hover{background:linear-gradient(90deg,rgba(47,111,143,0.08),rgba(93,165,126,0.06))}
+.userbar{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+.exercise{margin-top:1rem;display:flex;gap:1rem;align-items:center}
+footer.foot{text-align:center;padding:0.8rem;font-size:0.9rem;color:#555}
+
+@media(max-width:900px){
+  .main{flex-direction:column}
+  .sidebar{width:100%}
+}

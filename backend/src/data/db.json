@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "u_1781328362930_8903",
+      "name": "Usuario Random",
+      "createdAt": "2026-06-13T05:26:02.930Z"
+    }
+  ],
+  "topics": [
+    {
+      "id": "t1",
+      "title": "Introducción a POO",
+      "content": "Fundamentos de Programación Orientada a Objetos: clases, objetos, encapsulación, herencia y polimorfismo.",
+      "maxScore": 100
+    },
+    {
+      "id": "t2",
+      "title": "Arquitectura MVC",
+      "content": "Modelo-Vista-Controlador: separación de responsabilidades y flujo de datos en aplicaciones.",
+      "maxScore": 100
+    },
+    {
+      "id": "t3",
+      "title": "Node + TypeScript",
+      "content": "Buenas prácticas al desarrollar APIs con Node y TypeScript: tipado, modularidad y testing.",
+      "maxScore": 100
+    }
+  ],
+  "attempts": [
+    {
+      "id": "a_1781328362931_5835",
+      "userId": "u_1781328362930_8903",
+      "topicId": "t1",
+      "score": 85,
+      "maxScore": 100,
+      "timestamp": "2026-06-13T05:26:02.931Z"
+    }
+  ]
+}
